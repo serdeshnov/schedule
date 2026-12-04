@@ -15973,7 +15973,7 @@ DTSTAMP:20261204T090000Z
 DTSTART:20261204T090000Z
 DTEND:20261204T103000Z
 SUMMARY:Практическая фонетика (прак.)
-LOCATION:ауд. 324\, корп. 1\, ул. Ульянова д. 1
+LOCATION:ауд. 412\, корп. 1\, ул. Ульянова д. 1
 DESCRIPTION:Пара №3\, прак.\nПреподаватель: Аксе
  нова М. В.\nПодгруппа: 1
 BEGIN:VALARM
@@ -16284,21 +16284,6 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:lesson-1105171-2026-12-11-3@ya.mininuniver.ru
-DTSTAMP:20261211T090000Z
-DTSTART:20261211T090000Z
-DTEND:20261211T103000Z
-SUMMARY:Практическая фонетика (прак.)
-LOCATION:ауд. 324\, корп. 1\, ул. Ульянова д. 1
-DESCRIPTION:Пара №3\, прак.\nПреподаватель: Аксе
- нова М. В.\nПодгруппа: 1
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Практическая фонетика (прак.)
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:lesson-1105227-2026-12-11-4@ya.mininuniver.ru
 DTSTAMP:20261211T104000Z
 DTSTART:20261211T104000Z
@@ -16333,19 +16318,17 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:lesson-1105287-2026-12-12-3@ya.mininuniver.ru
+UID:lesson-1177552-2026-12-12-3@ya.mininuniver.ru
 DTSTAMP:20261212T090000Z
 DTSTART:20261212T090000Z
 DTEND:20261212T103000Z
-SUMMARY:Практика устной и письменной речи (а
- нглийский язык) (прак.)
-LOCATION:ауд. 226\, корп. 1\, ул. Ульянова д. 1
+SUMMARY:Практическая фонетика (прак.)
+LOCATION:ауд. 320\, корп. 1\, ул. Ульянова д. 1
 DESCRIPTION:Пара №3\, прак.\nПреподаватель: Аксе
  нова М. В.\nПодгруппа: 1
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Практика устной и письменной речи 
- (английский язык) (прак.)
+DESCRIPTION:Практическая фонетика (прак.)
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
@@ -16582,21 +16565,6 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:lesson-1105171-2026-12-18-3@ya.mininuniver.ru
-DTSTAMP:20261218T090000Z
-DTSTART:20261218T090000Z
-DTEND:20261218T103000Z
-SUMMARY:Практическая фонетика (прак.)
-LOCATION:ауд. 324\, корп. 1\, ул. Ульянова д. 1
-DESCRIPTION:Пара №3\, прак.\nПреподаватель: Аксе
- нова М. В.\nПодгруппа: 1
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Практическая фонетика (прак.)
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:lesson-1105230-2026-12-18-4@ya.mininuniver.ru
 DTSTAMP:20261218T104000Z
 DTSTART:20261218T104000Z
@@ -16631,19 +16599,17 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:lesson-1105287-2026-12-19-3@ya.mininuniver.ru
+UID:lesson-1177552-2026-12-19-3@ya.mininuniver.ru
 DTSTAMP:20261219T090000Z
 DTSTART:20261219T090000Z
 DTEND:20261219T103000Z
-SUMMARY:Практика устной и письменной речи (а
- нглийский язык) (прак.)
-LOCATION:ауд. 226\, корп. 1\, ул. Ульянова д. 1
+SUMMARY:Практическая фонетика (прак.)
+LOCATION:ауд. 320\, корп. 1\, ул. Ульянова д. 1
 DESCRIPTION:Пара №3\, прак.\nПреподаватель: Аксе
  нова М. В.\nПодгруппа: 1
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Практика устной и письменной речи 
- (английский язык) (прак.)
+DESCRIPTION:Практическая фонетика (прак.)
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
