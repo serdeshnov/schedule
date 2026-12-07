@@ -17214,6 +17214,23 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:lesson-1179345-2027-01-23-4@ya.mininuniver.ru
+DTSTAMP:20270123T104000Z
+DTSTART:20270123T104000Z
+DTEND:20270123T121000Z
+SUMMARY:Возрастная и педагогическая психоло
+ гия (лек.)
+LOCATION:Онлайн (ЭИОС\, Сферум)
+DESCRIPTION:Пара №4\, лек.\nПреподаватель: Шадри
+ на И. А.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Возрастная и педагогическая психо
+ логия (лек.)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:lesson-1156826-2027-01-26-3@ya.mininuniver.ru
 DTSTAMP:20270126T090000Z
 DTSTART:20270126T090000Z
@@ -17227,6 +17244,230 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Общая физическая подготовка (прак.
  )
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesson-1179349-2027-01-30-3@ya.mininuniver.ru
+DTSTAMP:20270130T090000Z
+DTSTART:20270130T090000Z
+DTEND:20270130T103000Z
+SUMMARY:Практикум по педагогической диагнос
+ тике образовательных результатов (лек.)
+LOCATION:Онлайн (ЭИОС\, Сферум)
+DESCRIPTION:Пара №3\, лек.\nПреподаватель: Смирн
+ ов К. Д.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Практикум по педагогической диагн
+ остике образовательных результатов (лек
+ .)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesson-1179353-2027-01-30-4@ya.mininuniver.ru
+DTSTAMP:20270130T104000Z
+DTSTART:20270130T104000Z
+DTEND:20270130T121000Z
+SUMMARY:Практикум по педагогической диагнос
+ тике образовательных результатов (лек.)
+LOCATION:Онлайн (ЭИОС\, Сферум)
+DESCRIPTION:Пара №4\, лек.\nПреподаватель: Смирн
+ ов К. Д.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Практикум по педагогической диагн
+ остике образовательных результатов (лек
+ .)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesson-1179357-2027-02-06-1@ya.mininuniver.ru
+DTSTAMP:20270206T053000Z
+DTSTART:20270206T053000Z
+DTEND:20270206T070000Z
+SUMMARY:Философия (лек.)
+LOCATION:Онлайн (ЭИОС\, Сферум)
+DESCRIPTION:Пара №1\, лек.\nПреподаватель: Хамид
+ улин А. М.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Философия (лек.)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesson-1179361-2027-02-06-2@ya.mininuniver.ru
+DTSTAMP:20270206T071000Z
+DTSTART:20270206T071000Z
+DTEND:20270206T084000Z
+SUMMARY:История педагогики (лек.)
+LOCATION:Онлайн (ЭИОС\, Сферум)
+DESCRIPTION:Пара №2\, лек.\nПреподаватель: Лебед
+ ева И. В.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:История педагогики (лек.)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesson-1179365-2027-02-06-3@ya.mininuniver.ru
+DTSTAMP:20270206T090000Z
+DTSTART:20270206T090000Z
+DTEND:20270206T103000Z
+SUMMARY:Возрастная и педагогическая психоло
+ гия (лек.)
+LOCATION:Онлайн (ЭИОС\, Сферум)
+DESCRIPTION:Пара №3\, лек.\nПреподаватель: Шадри
+ на И. А.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Возрастная и педагогическая психо
+ логия (лек.)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesson-1179369-2027-02-06-4@ya.mininuniver.ru
+DTSTAMP:20270206T104000Z
+DTSTART:20270206T104000Z
+DTEND:20270206T121000Z
+SUMMARY:Возрастная и педагогическая психоло
+ гия (лек.)
+LOCATION:Онлайн (ЭИОС\, Сферум)
+DESCRIPTION:Пара №4\, лек.\nПреподаватель: Шадри
+ на И. А.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Возрастная и педагогическая психо
+ логия (лек.)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesson-1179357-2027-02-13-1@ya.mininuniver.ru
+DTSTAMP:20270213T053000Z
+DTSTART:20270213T053000Z
+DTEND:20270213T070000Z
+SUMMARY:Философия (лек.)
+LOCATION:Онлайн (ЭИОС\, Сферум)
+DESCRIPTION:Пара №1\, лек.\nПреподаватель: Хамид
+ улин А. М.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Философия (лек.)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesson-1179361-2027-02-13-2@ya.mininuniver.ru
+DTSTAMP:20270213T071000Z
+DTSTART:20270213T071000Z
+DTEND:20270213T084000Z
+SUMMARY:История педагогики (лек.)
+LOCATION:Онлайн (ЭИОС\, Сферум)
+DESCRIPTION:Пара №2\, лек.\nПреподаватель: Лебед
+ ева И. В.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:История педагогики (лек.)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesson-1179373-2027-02-13-3@ya.mininuniver.ru
+DTSTAMP:20270213T090000Z
+DTSTART:20270213T090000Z
+DTEND:20270213T103000Z
+SUMMARY:Практикум по возрастной и педагогич
+ еской психологии (лек.)
+LOCATION:Онлайн (ЭИОС\, Сферум)
+DESCRIPTION:Пара №3\, лек.\nПреподаватель: Шадри
+ на И. А.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Практикум по возрастной и педагог
+ ической психологии (лек.)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesson-1179377-2027-02-13-4@ya.mininuniver.ru
+DTSTAMP:20270213T104000Z
+DTSTART:20270213T104000Z
+DTEND:20270213T121000Z
+SUMMARY:Практикум по возрастной и педагогич
+ еской психологии (лек.)
+LOCATION:Онлайн (ЭИОС\, Сферум)
+DESCRIPTION:Пара №4\, лек.\nПреподаватель: Шадри
+ на И. А.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Практикум по возрастной и педагог
+ ической психологии (лек.)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesson-1179357-2027-02-20-1@ya.mininuniver.ru
+DTSTAMP:20270220T053000Z
+DTSTART:20270220T053000Z
+DTEND:20270220T070000Z
+SUMMARY:Философия (лек.)
+LOCATION:Онлайн (ЭИОС\, Сферум)
+DESCRIPTION:Пара №1\, лек.\nПреподаватель: Хамид
+ улин А. М.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Философия (лек.)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesson-1179361-2027-02-20-2@ya.mininuniver.ru
+DTSTAMP:20270220T071000Z
+DTSTART:20270220T071000Z
+DTEND:20270220T084000Z
+SUMMARY:История педагогики (лек.)
+LOCATION:Онлайн (ЭИОС\, Сферум)
+DESCRIPTION:Пара №2\, лек.\nПреподаватель: Лебед
+ ева И. В.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:История педагогики (лек.)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesson-1179357-2027-02-27-1@ya.mininuniver.ru
+DTSTAMP:20270227T053000Z
+DTSTART:20270227T053000Z
+DTEND:20270227T070000Z
+SUMMARY:Философия (лек.)
+LOCATION:Онлайн (ЭИОС\, Сферум)
+DESCRIPTION:Пара №1\, лек.\nПреподаватель: Хамид
+ улин А. М.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Философия (лек.)
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lesson-1179361-2027-02-27-2@ya.mininuniver.ru
+DTSTAMP:20270227T071000Z
+DTSTART:20270227T071000Z
+DTEND:20270227T084000Z
+SUMMARY:История педагогики (лек.)
+LOCATION:Онлайн (ЭИОС\, Сферум)
+DESCRIPTION:Пара №2\, лек.\nПреподаватель: Лебед
+ ева И. В.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:История педагогики (лек.)
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
