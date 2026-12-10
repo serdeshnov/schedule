@@ -16210,7 +16210,7 @@ DTSTAMP:20261209T090000Z
 DTSTART:20261209T090000Z
 DTEND:20261209T103000Z
 SUMMARY:Практическая фонетика (прак.)
-LOCATION:ауд. 410\, корп. 1\, ул. Ульянова д. 1
+LOCATION:ауд. 318\, корп. 1\, ул. Ульянова д. 1
 DESCRIPTION:Пара №3\, прак.\nПреподаватель: Аксе
  нова М. В.\nПодгруппа: 1
 BEGIN:VALARM
@@ -16473,7 +16473,7 @@ DTSTAMP:20261216T090000Z
 DTSTART:20261216T090000Z
 DTEND:20261216T103000Z
 SUMMARY:Практическая фонетика (прак.)
-LOCATION:ауд. 410\, корп. 1\, ул. Ульянова д. 1
+LOCATION:ауд. 318\, корп. 1\, ул. Ульянова д. 1
 DESCRIPTION:Пара №3\, прак.\nПреподаватель: Аксе
  нова М. В.\nПодгруппа: 1
 BEGIN:VALARM
@@ -16748,12 +16748,12 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:lesson-1105248-2026-12-23-3@ya.mininuniver.ru
+UID:lesson-1181069-2026-12-23-3@ya.mininuniver.ru
 DTSTAMP:20261223T090000Z
 DTSTART:20261223T090000Z
 DTEND:20261223T103000Z
 SUMMARY:Практическая фонетика (прак.)
-LOCATION:ауд. 410\, корп. 1\, ул. Ульянова д. 1
+LOCATION:ауд. 320\, корп. 1\, ул. Ульянова д. 1
 DESCRIPTION:Пара №3\, прак.\nПреподаватель: Аксе
  нова М. В.\nПодгруппа: 1
 BEGIN:VALARM
@@ -16995,12 +16995,12 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:lesson-1105248-2026-12-30-3@ya.mininuniver.ru
+UID:lesson-1181070-2026-12-30-3@ya.mininuniver.ru
 DTSTAMP:20261230T090000Z
 DTSTART:20261230T090000Z
 DTEND:20261230T103000Z
 SUMMARY:Практическая фонетика (прак.)
-LOCATION:ауд. 410\, корп. 1\, ул. Ульянова д. 1
+LOCATION:ауд. 318\, корп. 1\, ул. Ульянова д. 1
 DESCRIPTION:Пара №3\, прак.\nПреподаватель: Аксе
  нова М. В.\nПодгруппа: 1
 BEGIN:VALARM
